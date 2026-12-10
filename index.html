@@ -119,7 +119,7 @@
         <div class="header">
             <span class="brand-badge">Official Policy</span>
             <h1>Privacy Policy</h1>
-            <p class="last-updated">App: <strong>Whiteboard: Draw, Write, Notes</strong> (<code>com.whiteboard.draw.write.notes</code>) | Last updated: December 8, 2026</p>
+            <p class="last-updated">App: <strong>Whiteboard: Draw, Write, Notes</strong> (<code>com.whiteboard.draw.write.notes</code>) | Last updated: December 10, 2026</p>
         </div>
 
         <div class="highlight-box">
@@ -138,7 +138,7 @@
         <h2>3. Live Class (Real-Time Sync, Voice &amp; Free Quota)</h2>
         <p>Live Class is optional and activates only when you tap <strong>Start a class</strong> or <strong>Join a class</strong>:</p>
         <ul>
-            <li><strong>Session Relay (Cloudflare):</strong> Board strokes, shapes, pages, laser pointer positions, pause/guest-board states, and user-chosen display names are synchronized during the active class via our <strong>Cloudflare Workers &amp; Durable Objects</strong> backend. Live Class rooms do not support persistent text chat or video streaming.</li>
+            <li><strong>Session Relay (Cloudflare):</strong> Board strokes, shapes, pages, laser pointer positions, board pause states, and user-chosen display names are synchronized during the active class via our <strong>Cloudflare Workers &amp; Durable Objects</strong> backend. Live Class rooms do not support persistent text chat or video streaming.</li>
             <li><strong>Live Voice (WebRTC):</strong> Teacher and unmuted student audio streams via WebRTC using <code>stun.cloudflare.com:3478</code> for peer connection setup. Audio is not recorded or stored by our servers.</li>
             <li><strong>Temporary Storage &amp; Auto-Expiry:</strong> Server-side Live Class room state is ephemeral for the active session (including up to a 5-minute teacher background grace window) and is deleted when the class ends or expires. Students keep a local offline copy of the boards they joined until deleted from Class history.</li>
             <li><strong>Daily Free Limit (Hashed Device ID):</strong> To enforce the free 2-hour/day teacher limit without accounts, teacher devices send a <strong>one-way SHA-256 hash</strong> of the Android ID (<code>ANDROID_ID</code>) to record daily millisecond quota usage per UTC day. Quota logs are pruned automatically after 7 days.</li>
